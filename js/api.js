@@ -142,10 +142,17 @@ function escapeHtml(str) {
 /**
  * Generate movie card HTML conforming to the exact card design
  * @param {Object} movie
+ * @param {Object} [options={}]
+ * @param {string} [options.wrapperClass="col-12 col-md-6 col-lg-4 col-xl-3"]
  * @returns {string} HTML string
  */
-export function createMovieCard(movie) {
+export function createMovieCard(movie, options = {}) {
   if (!movie) return "";
+
+  const wrapperClass =
+    typeof options === "object" && options !== null && options.wrapperClass
+      ? options.wrapperClass
+      : "col-12 col-md-6 col-lg-4 col-xl-3";
 
   const root =
     typeof window !== "undefined" && window.location?.pathname?.includes("/pages/")
@@ -214,7 +221,7 @@ export function createMovieCard(movie) {
   const genre = getMovieGenre(movie);
 
   return `
-    <div class="col-12 col-md-6 col-lg-4 col-xl-3">
+    <div class="${wrapperClass}">
       <article class="movie-card" data-movie-id="${movie.id}">
         <!-- Movie Poster -->
         <div class="poster-wrap">
