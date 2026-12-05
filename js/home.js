@@ -87,8 +87,8 @@ function initMovieCarousel(key, containerSelector, prevSelector, nextSelector) {
   }
 
   const swiper = new window.Swiper(container, {
-    slidesPerView: 2,
-    spaceBetween: 16,
+    slidesPerView: 1,
+    spaceBetween: 24,
     grabCursor: true,
     loop: true,
     speed: prefersReducedMotion ? 0 : 650,
@@ -112,10 +112,13 @@ function initMovieCarousel(key, containerSelector, prevSelector, nextSelector) {
       prevEl: prevSelector,
     },
     breakpoints: {
-      576: {
+      768: {
+        slidesPerView: 2,
+      },
+      992: {
         slidesPerView: 3,
       },
-      768: {
+      1200: {
         slidesPerView: 4,
       },
     },

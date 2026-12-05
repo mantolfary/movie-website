@@ -148,6 +148,9 @@ select {
 .nav-icon-btn:hover {
   color: var(--text);
 }
+.nav-favorite-label {
+  display: none;
+}
 .favorite-count {
   background: var(--red);
   border-radius: 10px;
@@ -1060,9 +1063,27 @@ select {
 /* ==========================================================================
    RESPONSIVENESS
    ========================================================================== */
-@media (max-width: 991px) {
+@media (max-width: 991.98px) {
   .nav-search {
-    width: 200px;
+    display: none;
+  }
+  .nav-actions {
+    justify-content: space-between;
+    margin-left: 1.1rem;
+    padding: 0.4rem 0;
+  }
+  .nav-favorite-link {
+    align-items: center;
+    display: inline-flex;
+    font-size: 0.88rem;
+    gap: 0.45rem;
+  }
+  .nav-favorite-label {
+    display: inline;
+  }
+  .nav-favorite-link .favorite-count {
+    padding: 0 0.35rem;
+    position: static;
   }
   .details-layout {
     gap: 2rem;

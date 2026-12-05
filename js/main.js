@@ -36,8 +36,9 @@ if (navEl) {
               <input name="q" type="search" placeholder="Search movies, cast, director..." aria-label="Search movies">
             </form>
 
-            <a class="nav-icon-link" href="${root}pages/favorites.html" aria-label="Favorites">
+            <a class="nav-icon-link nav-favorite-link" href="${root}pages/favorites.html" aria-label="Favorites">
               <i class="bi bi-heart"></i>
+              <span class="nav-favorite-label">Favorite</span>
               <span id="favorite-count" class="favorite-count">0</span>
             </a>
 
