@@ -231,20 +231,6 @@
     height: 32px;
     width: 32px;
   }
-  .movie-carousel .movie-card-body {
-    padding: 0.8rem;
-  }
-  .movie-carousel .movie-title {
-    font-size: 0.86rem;
-  }
-  .movie-carousel .movie-card-actions {
-    flex-direction: column;
-  }
-  .movie-carousel .card-user-rating {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.25rem;
-  }
 }
 [data-theme="light"] .hero-section {
   background: #f8f9fa;
